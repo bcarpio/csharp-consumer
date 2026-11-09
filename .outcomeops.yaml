@@ -1,0 +1,11 @@
+version: "1.0"
+code_generation:
+  backend: "csharp"
+project_context: |
+  csharp-consumer is the CONSUMER repo in the C# cross-repo test pair (producer =
+  csharp-shared). Service.cs uses Shared.Math and calls MathUtils.Add / .Multiply
+  across the repo boundary (ADR-056).
+ingestion:
+  symbol_graph:
+    enabled: true
+    languages: ["csharp"]
